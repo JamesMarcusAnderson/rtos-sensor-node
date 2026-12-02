@@ -1,3 +1,5 @@
+[![CI](https://github.com/JamesMarcusAnderson/rtos-sensor-node/actions/workflows/ci.yml/badge.svg)](https://github.com/JamesMarcusAnderson/rtos-sensor-node/actions/workflows/ci.yml)
+
 # rtos-sensor-node
 FreeRTOS sensor node on RP2040. Reads temperature over I2C, samples the supply
 rail through the ADC, logs to UART, runs a supervised watchdog, and blinks a
