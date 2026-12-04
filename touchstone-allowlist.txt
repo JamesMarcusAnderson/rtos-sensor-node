@@ -1,0 +1,5 @@
+# Touchstone allowlist: interface names the code must speak, with reasons.
+# One entry per line: the name, then the reason it must stay. Entries
+# without a reason are ignored.
+cmake CMakeLists.txt is the literal file name the CMake build system requires for the pico-sdk firmware build; it cannot be renamed.
+freertos FreeRTOSConfig.h is the literal application-configuration header name the FreeRTOS kernel includes, and FREERTOS_CONFIG_H is its conventional include guard; neither can be renamed without breaking the kernel build.
